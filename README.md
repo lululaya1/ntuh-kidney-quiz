@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
@@ -286,7 +285,7 @@
       <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
       </svg>
-      <span class="font-black text-sm sm:text-base tracking-wide">臺大醫院愛腎園遊會</span>
+      <span class="font-black text-sm sm:text-base tracking-wide">護腎快問快答</span>
     </div>
   </header>
 
@@ -494,7 +493,7 @@
 
   <!-- 頁尾 -->
   <footer class="w-full max-w-md text-center mt-5 text-xs font-bold text-slate-500">
-    臺大醫院愛腎園遊會｜衛生教育互動遊戲（3 版本 × 30 題）
+    臺大醫院愛腎園遊會互動遊戲
   </footer>
 
   <!-- 工作人員工具：分享 QR Code 彈窗 -->
