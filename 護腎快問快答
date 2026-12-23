@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>臺大醫院愛腎園遊會｜護腎快問快答</title>
+  <title>護腎快問快答</title>
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
   <style>
     :root {
@@ -332,7 +332,7 @@
   <div class="app">
     <div class="header">
       <div class="badge-row">
-        <span class="badge">臺大醫院愛腎園遊會</span>
+        <span class="badge">世界腎臟日園遊會</span>
         <span class="ver-tag">v2026.12 · 5 題過關 / 3 顆愛心</span>
       </div>
       <h1>護腎快問快答</h1>
